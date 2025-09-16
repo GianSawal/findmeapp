@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297868412532",
+    "project_id": "findme-dcebc",
+    "storage_bucket": "findme-dcebc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297868412532:android:fd1bacf652b5bd9e7d7321",
+        "android_client_info": {
+          "package_name": "com.example.new_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcSIuTXTP30XTWPF9qNeTinbTPO18v8I4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
